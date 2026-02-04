@@ -1,0 +1,1 @@
+# examen practic Fundamentele Programarii - 2026 UBB
