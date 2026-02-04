@@ -1,0 +1,2 @@
+Sedinta(data='1900-12-01',ora='08:40:00', subiect='dsas', ora='08:40:00', extraordinara='True')
+Sedinta(data='1900-12-01',ora='12:12:00', subiect='dsas', ora='12:12:00', extraordinara='False')
